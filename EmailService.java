@@ -20,7 +20,7 @@ public class EmailService {
 
     // ===================== CONFIGURE THESE =====================
     private static final String SENDER_EMAIL = "surajjjj5422@gmail.com";
-    private static final String SENDER_APP_PASSWORD = "mugo bgdu blon onkp";
+    private static final String SENDER_APP_PASSWORD = "**** **** **** ****";
     private static final String SENDER_NAME = "RSSM Library System";
     // ==============================================================
 
